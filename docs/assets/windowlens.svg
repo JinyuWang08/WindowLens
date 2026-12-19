@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 192" width="960" height="192" role="img" aria-labelledby="title desc">
+  <title id="title">WindowLens</title>
+  <desc id="desc">A Windows Save button exposed as a named UI Automation control and returned as JSON.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="0.45">
+      <stop stop-color="#0d172d"/><stop offset="1" stop-color="#14273e"/>
+    </linearGradient>
+    <pattern id="dots" x="0" y="0" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="0.85" fill="#a4bdde" opacity="0.18"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="192" rx="16" fill="url(#bg)"/>
+  <rect width="960" height="192" rx="16" fill="url(#dots)"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <g transform="translate(37 53)" fill="none" stroke-linecap="round" stroke-width="4.5">
+      <rect x="0" y="2" width="66" height="56" rx="10" fill="#142743" stroke="#8db7ff"/>
+      <path d="M1 18h64" stroke="#8db7ff" stroke-width="3"/>
+      <path d="M10 10h1m7 0h1m7 0h1" stroke="#8db7ff" stroke-width="3.5"/>
+      <path d="m61 60 15 15" stroke="#4de0c4" stroke-width="6"/>
+      <circle cx="48" cy="47" r="19" fill="#112b37" stroke="#4de0c4"/>
+      <path d="M41 44h14m-14 7h8" stroke="#d6fffa" stroke-width="3"/>
+    </g>
+    <text x="134" y="98" fill="#f2f7ff" font-size="48" font-weight="700" letter-spacing="-1.6">WindowLens</text>
+    <text x="137" y="130" font-size="16" font-weight="600" letter-spacing="1.5" fill="#99b6da">WINDOWS x64  ·  CLI + MCP</text>
+    <g transform="translate(493 46)">
+      <rect width="125" height="102" rx="10" fill="#192f4e" stroke="#577ca9"/>
+      <path d="M0 22h125" stroke="#577ca9"/>
+      <path d="M10 11h17m77 0h10" stroke="#8daed5" stroke-width="3" stroke-linecap="round"/>
+      <rect x="19" y="41" width="87" height="39" rx="7" fill="#335888" stroke="#95bfff"/>
+      <text x="62" y="67" font-size="19" font-weight="600" fill="#f4f8ff" text-anchor="middle">Save</text>
+    </g>
+    <path d="M627 97h76m-8-7 8 7-8 7" fill="none" stroke="#4de0c4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="665" y="84" text-anchor="middle" font-size="14" font-weight="700" letter-spacing="1" fill="#70e7d2">UIA</text>
+    <rect x="714" y="35" width="215" height="124" rx="10" fill="#0c192b" stroke="#3a5673"/>
+    <g font-family="Consolas, monospace" font-size="16" fill="#bbd4f5">
+      <text x="729" y="61">{</text>
+      <text x="741" y="87">"role": <tspan fill="#75e7cc">"Button"</tspan>,</text>
+      <text x="741" y="113">"name": <tspan fill="#75e7cc">"Save"</tspan></text>
+      <text x="729" y="139">}</text>
+    </g>
+  </g>
+</svg>

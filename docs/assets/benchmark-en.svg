@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="318" viewBox="0 0 960 318" role="img" aria-labelledby="title desc">
+  <title id="title">Three paired trials with each 2.0 metric set to 100%</title>
+  <desc id="desc">Worker starts −88.5%, Total CPU time −84.6%, Mean peak working set −45.8%, Total elapsed time −3.4%</desc>
+  <rect width="960" height="318" rx="16" fill="#101e33"/>
+  <g font-family="Segoe UI, Arial, Microsoft YaHei, sans-serif">
+    <text x="30" y="40" fill="#eef5ff" font-weight="600" font-size="21">Same responses, two collection methods</text>
+    <rect x="592" y="25" width="18" height="12" rx="3" fill="#809abe"/>
+    <text x="619" y="38" fill="#d9e6fc" font-size="17">2.0 (100%)</text>
+    <rect x="728" y="25" width="18" height="12" rx="3" fill="#4addbd"/>
+    <text x="755" y="38" fill="#d9e6fc" font-size="17">2.1</text>
+    <text x="928" y="38" fill="#adc1df" font-size="17" text-anchor="end">Reduction</text>
+    <path d="M30 59H930" stroke="#354760"/>
+    <path d="M271 74V298M401 74V298M531 74V298M661 74V298M791 74V298" stroke="#2b405b" stroke-dasharray="3 5"/>
+    <g transform="translate(0 80)">
+      <text x="30" y="21" fill="#e1ebfc" font-size="19">Worker starts</text>
+      <rect x="271" y="0" width="520" height="11" rx="3" fill="#809abe"/>
+      <rect x="271" y="17" width="60.00" height="11" rx="3" fill="#4addbd"/>
+      <text x="928" y="22" font-size="23" font-weight="600" fill="#7debd2" text-anchor="end">−88.5%</text>
+    </g>
+    <g transform="translate(0 139)">
+      <text x="30" y="21" fill="#e1ebfc" font-size="19">Total CPU time</text>
+      <rect x="271" y="0" width="520" height="11" rx="3" fill="#809abe"/>
+      <rect x="271" y="17" width="80.14" height="11" rx="3" fill="#4addbd"/>
+      <text x="928" y="22" font-size="23" font-weight="600" fill="#7debd2" text-anchor="end">−84.6%</text>
+    </g>
+    <g transform="translate(0 198)">
+      <text x="30" y="21" fill="#e1ebfc" font-size="19">Mean peak working set</text>
+      <rect x="271" y="0" width="520" height="11" rx="3" fill="#809abe"/>
+      <rect x="271" y="17" width="282.01" height="11" rx="3" fill="#4addbd"/>
+      <text x="928" y="22" font-size="23" font-weight="600" fill="#7debd2" text-anchor="end">−45.8%</text>
+    </g>
+    <g transform="translate(0 257)">
+      <text x="30" y="21" fill="#e1ebfc" font-size="19">Total elapsed time</text>
+      <rect x="271" y="0" width="520" height="11" rx="3" fill="#809abe"/>
+      <rect x="271" y="17" width="502.27" height="11" rx="3" fill="#4addbd"/>
+      <text x="928" y="22" font-size="23" font-weight="600" fill="#7debd2" text-anchor="end">−3.4%</text>
+    </g>
+  </g>
+</svg>
