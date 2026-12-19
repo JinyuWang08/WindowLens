@@ -1,0 +1,8 @@
+# Replace the two paths with absolute paths for this installation.
+# setup-mcp.ps1 can generate a usable codex.local.toml automatically.
+[mcp_servers.windowlens]
+command = 'C:\Tools\WindowLens\.venv\Scripts\python.exe'
+args = ['-I', 'C:\Tools\WindowLens\server.py']
+startup_timeout_sec = 25
+tool_timeout_sec = 150
+enabled = true

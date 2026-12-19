@@ -1,0 +1,130 @@
+{
+  "trial": 3,
+  "matched": true,
+  "length": 1391,
+  "logicalCpus": 24,
+  "v20": {
+    "workers": 15,
+    "cpu_ms": 2562.5,
+    "peak_mib": 77.25,
+    "detect_s": 22.967,
+    "elapsed_s": 23.438,
+    "checks": 34,
+    "events": 931,
+    "status": "completed",
+    "rewrites": 3,
+    "updates": null,
+    "detail": [
+      {
+        "command": "document",
+        "cpu_ms": 125.0,
+        "peak_mib": 40.199,
+        "status": "ok"
+      },
+      {
+        "command": "incremental",
+        "cpu_ms": 187.5,
+        "peak_mib": 40.191,
+        "status": "reset_required"
+      },
+      {
+        "command": "document",
+        "cpu_ms": 171.875,
+        "peak_mib": 40.305,
+        "status": "ok"
+      },
+      {
+        "command": "incremental",
+        "cpu_ms": 156.25,
+        "peak_mib": 40.25,
+        "status": "reset_required"
+      },
+      {
+        "command": "document",
+        "cpu_ms": 156.25,
+        "peak_mib": 40.258,
+        "status": "ok"
+      },
+      {
+        "command": "incremental",
+        "cpu_ms": 140.625,
+        "peak_mib": 40.188,
+        "status": "reset_required"
+      },
+      {
+        "command": "document",
+        "cpu_ms": 156.25,
+        "peak_mib": 40.25,
+        "status": "ok"
+      },
+      {
+        "command": "incremental",
+        "cpu_ms": 156.25,
+        "peak_mib": 40.277,
+        "status": "ok"
+      },
+      {
+        "command": "incremental",
+        "cpu_ms": 156.25,
+        "peak_mib": 40.391,
+        "status": "ok"
+      },
+      {
+        "command": "incremental",
+        "cpu_ms": 156.25,
+        "peak_mib": 40.262,
+        "status": "ok"
+      },
+      {
+        "command": "incremental",
+        "cpu_ms": 203.125,
+        "peak_mib": 40.188,
+        "status": "ok"
+      },
+      {
+        "command": "incremental",
+        "cpu_ms": 125.0,
+        "peak_mib": 40.32,
+        "status": "ok"
+      },
+      {
+        "command": "complete",
+        "cpu_ms": 375.0,
+        "peak_mib": 41.996,
+        "status": "completed"
+      },
+      {
+        "command": "incremental",
+        "cpu_ms": 156.25,
+        "peak_mib": 40.285,
+        "status": "ok"
+      },
+      {
+        "command": "document",
+        "cpu_ms": 140.625,
+        "peak_mib": 40.164,
+        "status": "ok"
+      }
+    ]
+  },
+  "v21": {
+    "workers": 1,
+    "cpu_ms": 328.125,
+    "peak_mib": 42.06,
+    "detect_s": 22.969,
+    "elapsed_s": 22.969,
+    "checks": 34,
+    "events": 931,
+    "status": "completed",
+    "rewrites": 3,
+    "updates": 22,
+    "detail": [
+      {
+        "command": "collect",
+        "cpu_ms": 328.125,
+        "peak_mib": 42.062,
+        "status": "completed"
+      }
+    ]
+  }
+}

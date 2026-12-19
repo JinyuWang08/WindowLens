@@ -1,0 +1,36 @@
+# Local virtual environments and execution traces
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.log
+*.env
+.env.*
+*.local.toml
+.codex/
+config.toml
+AGENTS.md
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+# Release assets, offline caches, captures and local fixtures
+dist/
+build/
+*.exe
+*.msi
+*.dll
+*.pdb
+*.zip
+*.7z
+*.whl
+wheels/
+baseline/
+local-runs/
+live_probe.py
+deepseek-live-metrics.json
+DeepSeek-*
+*.png
+*.jpg
+*.webp
+*.bak

@@ -1,0 +1,64 @@
+{
+  "trial": 1,
+  "matched": true,
+  "length": 181,
+  "logicalCpus": 24,
+  "v20": {
+    "workers": 4,
+    "cpu_ms": 609.375,
+    "peak_mib": 75.05,
+    "detect_s": 3.926,
+    "elapsed_s": 4.351,
+    "checks": 7,
+    "events": 116,
+    "status": "completed",
+    "rewrites": 0,
+    "updates": null,
+    "detail": [
+      {
+        "command": "document",
+        "cpu_ms": 156.25,
+        "peak_mib": 40.242,
+        "status": "ok"
+      },
+      {
+        "command": "complete",
+        "cpu_ms": 156.25,
+        "peak_mib": 40.723,
+        "status": "completed"
+      },
+      {
+        "command": "incremental",
+        "cpu_ms": 156.25,
+        "peak_mib": 40.277,
+        "status": "ok"
+      },
+      {
+        "command": "document",
+        "cpu_ms": 140.625,
+        "peak_mib": 40.211,
+        "status": "ok"
+      }
+    ]
+  },
+  "v21": {
+    "workers": 1,
+    "cpu_ms": 109.375,
+    "peak_mib": 40.59,
+    "detect_s": 3.925,
+    "elapsed_s": 3.925,
+    "checks": 7,
+    "events": 116,
+    "status": "completed",
+    "rewrites": 0,
+    "updates": 2,
+    "detail": [
+      {
+        "command": "collect",
+        "cpu_ms": 109.375,
+        "peak_mib": 40.59,
+        "status": "completed"
+      }
+    ]
+  }
+}
